@@ -1,0 +1,9 @@
+# Dependency folders
+node_modules/
+
+# Secrets 
+.env
+
+# Build files
+dist/
+build/
